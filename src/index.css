@@ -1,0 +1,6 @@
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:#0a0d14;color:#e8edf5;font-family:'Syne',sans-serif;-webkit-font-smoothing:antialiased}
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:#0a0d14}
+::-webkit-scrollbar-thumb{background:#1e2638;border-radius:3px}
+button{font-family:inherit;cursor:pointer}
